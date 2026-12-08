@@ -2,9 +2,8 @@
 
 A Dynamic Island-style payment pill that unfolds into a controls card, while a floating bubble morphs between balance and history cards — all driven by measured content and shared Reanimated values.
 
-<!-- 🎬 HERO GIF: add the demo recording here.
-<img width="800" alt="expo-hyper-island demo" src="YOUR_GIF_URL" />
--->
+<img width="1080" height="607" alt="km_20261107_1080p_60f_20261209_035318-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/e5fcfe06-6cad-4d6a-baed-f66b945ecc07" />
+
 
 ---
 
